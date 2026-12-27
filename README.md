@@ -4,7 +4,7 @@ A 4-week data analysis internship project: cleaning a retail sales dataset, anal
  
 **Author:** Nadar Shalini Harikrishnan, B.Sc. Data Science, SIES College, Mumbai
  
-**Links:** [Google Sheet](https://github.com/shalininadar66/superstore-sales-analysis/blob/main/Superstore_Cleaned.csv) | [Dashboard](PASTE_DASHBOARD_LINK)
+**Links:** [Google Sheet](https://github.com/shalininadar66/superstore-sales-analysis/blob/main/Superstore_Cleaned.csv) | [Dashboard](https://github.com/shalininadar66/superstore-sales-analysis/blob/main/Dashboard/Superstore_Dashboard.png)
  
 ## Project overview
  
